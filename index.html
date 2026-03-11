@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- TODO: Set the document title to the name of your application -->
+    <title>Smart Public Transport Demand Prediction</title>
+    <meta name="description" content="AI-powered public transport demand prediction. Upload data, explore analytics, and forecast passenger demand with machine learning." />
+    <meta name="author" content="TransitAI" />
+    <meta property="og:title" content="Smart Public Transport Demand Prediction" />
+    <meta property="og:description" content="AI-powered public transport demand prediction and analytics dashboard." />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@Lovable" />
+    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png" />
+  </head>
+
+  <body>
+    <div id="root"></div>
+
+    <!--
+      When this file is opened directly (file://) the browser will try to load
+      /src/main.tsx from disk, which has no JS MIME type and will be blocked.
+      The app must be served by Vite's dev server (`npm run dev`).
+      To make life easier we redirect the user automatically if they forget.
+    -->
+    <script>
+      if (location.protocol === 'file:') {
+        // attempt to redirect to the local dev server on port 8080
+        const dev = 'http://127.0.0.1:8080' + location.pathname;
+        console.warn('Detected file:// protocol, redirecting to ' + dev);
+        window.location.href = dev;
+      }
+    </script>
+
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
